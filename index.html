@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScriptForge — Premium Scripts & Dev Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-icon">⬡</span>
+      <span class="logo-text">Script<em>Forge</em></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li class="has-mega">
+        <a href="#shop">Shop <span class="chevron">▾</span></a>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>By Platform</h4>
+            <a href="#">Discord Bots</a>
+            <a href="#">FiveM Scripts</a>
+            <a href="#">Minecraft Plugins</a>
+            <a href="#">Roblox Scripts</a>
+          </div>
+          <div class="mega-col">
+            <h4>By Language</h4>
+            <a href="#">Node.js Scripts</a>
+            <a href="#">Python Scripts</a>
+            <a href="#">React Projects</a>
+            <a href="#">Web Apps</a>
+          </div>
+          <div class="mega-col">
+            <h4>Solutions</h4>
+            <a href="#">SaaS Templates</a>
+            <a href="#">AI Tools</a>
+            <a href="#">Automation</a>
+            <a href="#">APIs</a>
+          </div>
+          <div class="mega-col mega-featured">
+            <h4>🔥 Trending</h4>
+            <div class="mini-card">AI Chatbot Starter — <strong>$29</strong></div>
+            <div class="mini-card">Discord Modbot Pro — <strong>$19</strong></div>
+            <div class="mini-card">FiveM HUD v3 — <strong>$49</strong></div>
+          </div>
+        </div>
+      </li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#new">New Releases</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#support">Support</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">☀</button>
+      <a href="#" class="btn-ghost">Login</a>
+      <a href="#" class="btn-primary">Register</a>
+    </div>
+
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <canvas id="gridCanvas"></canvas>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+  </div>
+
+  <div class="code-float cf1"><code>const bot = new Discord.Client();</code></div>
+  <div class="code-float cf2"><code>await fivem.triggerEvent('spawn');</code></div>
+  <div class="code-float cf3"><code>@app.route('/api/v1/users')</code></div>
+  <div class="code-float cf4"><code>npm install scriptforge-sdk</code></div>
+  <div class="code-float cf5"><code>SELECT * FROM scripts WHERE rating > 4.5</code></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">⚡ 12,000+ Scripts Available</div>
+    <h1 class="hero-title">
+      Premium Scripts &<br />
+      <em class="hero-accent">Dev Solutions</em>
+    </h1>
+    <p class="hero-sub">
+      Discover high-quality scripts, automation tools, bots, web apps,<br />
+      and development resources built for peak performance.
+    </p>
+    <div class="hero-btns">
+      <a href="#shop" class="btn-primary btn-lg">Browse Products</a>
+      <a href="#categories" class="btn-outline btn-lg">View Categories</a>
+      <a href="#seller" class="btn-ghost btn-lg">Become a Seller</a>
+      <a href="#" class="btn-discord btn-lg">Join Discord</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" data-target="12847">0</span>
+        <span class="stat-label">Scripts Sold</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="4200">0</span>
+        <span class="stat-label">Happy Developers</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="98">0</span>
+        <span class="stat-label">% Satisfaction</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="320">0</span>
+        <span class="stat-label">Sellers</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══════════════════ TRUST BAR ══════════════════ -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">🔒 SSL Secured</div>
+    <div class="trust-item">✅ Verified Sellers</div>
+    <div class="trust-item">💳 Secure Payments</div>
+    <div class="trust-item">↩ 14-Day Refund</div>
+    <div class="trust-item">🚀 Instant Download</div>
+    <div class="trust-item">📄 Full License</div>
+    <div class="trust-item">🤝 24/7 Support</div>
+  </div>
+</div>
+
+<!-- ══════════════════ CATEGORIES ══════════════════ -->
+<section class="section categories-section" id="categories">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Browse</div>
+      <h2 class="section-title">Explore Categories</h2>
+      <p class="section-sub">Everything a developer needs, neatly organised.</p>
+    </div>
+
+    <div class="categories-grid">
+      <div class="cat-card" data-count="248">
+        <div class="cat-icon">🤖</div>
+        <h3>Discord Bots</h3>
+        <p>Moderation, music, leveling & utility bots</p>
+        <span class="cat-count">248 products</span>
+      </div>
+      <div class="cat-card" data-count="194">
+        <div class="cat-icon">🎮</div>
+        <h3>FiveM Scripts</h3>
+        <p>RP jobs, HUDs, vehicles & server utilities</p>
+        <span class="cat-count">194 products</span>
+      </div>
+      <div class="cat-card" data-count="156">
+        <div class="cat-icon">⛏</div>
+        <h3>Minecraft Plugins</h3>
+        <p>Bukkit, Spigot & Paper server plugins</p>
+        <span class="cat-count">156 products</span>
+      </div>
+      <div class="cat-card" data-count="312">
+        <div class="cat-icon">🌐</div>
+        <h3>Web Applications</h3>
+        <p>Full-stack apps, dashboards & portals</p>
+        <span class="cat-count">312 products</span>
+      </div>
+      <div class="cat-card" data-count="203">
+        <div class="cat-icon">☁️</div>
+        <h3>SaaS Templates</h3>
+        <p>Launch-ready SaaS starters & boilerplates</p>
+        <span class="cat-count">203 products</span>
+      </div>
+      <div class="cat-card" data-count="178">
+        <div class="cat-icon">⚛️</div>
+        <h3>React Projects</h3>
+        <p>Components, hooks & full React apps</p>
+        <span class="cat-count">178 products</span>
+      </div>
+      <div class="cat-card" data-count="267">
+        <div class="cat-icon">🐍</div>
+        <h3>Python Scripts</h3>
+        <p>Scrapers, bots, ML tools & automations</p>
+        <span class="cat-count">267 products</span>
+      </div>
+      <div class="cat-card" data-count="221">
+        <div class="cat-icon">⚙️</div>
+        <h3>Automation Tools</h3>
+        <p>Workflow automation, schedulers & macros</p>
+        <span class="cat-count">221 products</span>
+      </div>
+      <div class="cat-card" data-count="143">
+        <div class="cat-icon">🧠</div>
+        <h3>AI Tools</h3>
+        <p>GPT integrations, LLM wrappers & prompts</p>
+        <span class="cat-count">143 products</span>
+      </div>
+      <div class="cat-card" data-count="119">
+        <div class="cat-icon">🔌</div>
+        <h3>APIs</h3>
+        <p>REST APIs, webhooks & backend services</p>
+        <span class="cat-count">119 products</span>
+      </div>
+      <div class="cat-card" data-count="88">
+        <div class="cat-icon">📱</div>
+        <h3>Mobile Apps</h3>
+        <p>React Native, Flutter & Swift templates</p>
+        <span class="cat-count">88 products</span>
+      </div>
+      <div class="cat-card" data-count="97">
+        <div class="cat-icon">🛡️</div>
+        <h3>Security Tools</h3>
+        <p>Pentesting scripts & security utilities</p>
+        <span class="cat-count">97 products</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FEATURED PRODUCTS ══════════════════ -->
+<section class="section products-section" id="shop">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Marketplace</div>
+      <h2 class="section-title">Featured Products</h2>
+      <p class="section-sub">Hand-picked scripts reviewed for quality and performance.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="bestseller">Best Sellers</button>
+      <button class="filter-btn" data-filter="new">New Releases</button>
+      <button class="filter-btn" data-filter="sale">On Sale</button>
+      <button class="filter-btn" data-filter="free">Free</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card" data-tags="bestseller">
+        <div class="product-media">
+          <div class="product-thumb thumb-1"></div>
+          <div class="product-badges"><span class="badge badge-hot">🔥 Best Seller</span></div>
+          <div class="product-actions">
+            <button class="action-btn" title="Wishlist">♡</button>
+            <button class="action-btn" title="Quick View" onclick="openModal('Discord Moderation Bot Pro', '$24.99', '⭐ 4.9 (312 reviews)', 'Full-featured Discord bot with auto-mod, anti-spam, logging, ticket systems, and slash commands. Built on Discord.js v14.')">👁</button>
+            <button class="action-btn" title="Compare">⇄</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Discord Bots</span>
+          <h3 class="product-title">Discord Moderation Bot Pro</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="review-count">(312)</span>
+          </div>
+          <div class="product-footer">
+            <span class="price">$24.99</span>
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-tags="new sale">
+        <div class="product-media">
+          <div class="product-thumb thumb-2"></div>
+          <div class="product-badges">
+            <span class="badge badge-new">New</span>
+            <span class="badge badge-sale">−40%</span>
+          </div>
+          <div class="product-actions">
+            <button class="action-btn" title="Wishlist">♡</button>
+            <button class="action-btn" title="Quick View" onclick="openModal('FiveM Advanced HUD v3', '$29.99', '⭐ 4.8 (187 reviews)', 'Fully customizable FiveM HUD with speedometer, minimap, health bars, inventory display and NUI framework support.')">👁</button>
+            <button class="action-btn" title="Compare">⇄</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">FiveM Scripts</span>
+          <h3 class="product-title">FiveM Advanced HUD v3</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="review-count">(187)</span>
+          </div>
+          <div class="product-footer">
+            <span class="price-old">$49.99</span>
+            <span class="price">$29.99</span>
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-tags="bestseller">
+        <div class="product-media">
+          <div class="product-thumb thumb-3"></div>
+          <div class="product-badges"><span class="badge badge-hot">⚡ Top Rated</span></div>
+          <div class="product-actions">
+            <button class="action-btn" title="Wishlist">♡</button>
+            <button class="action-btn" title="Quick View" onclick="openModal('SaaS Starter Kit Pro', '$79.99', '⭐ 5.0 (94 reviews)', 'Complete SaaS boilerplate with Next.js, Stripe, Prisma, Auth.js, Resend email, and Tailwind CSS. Ship faster.')">👁</button>
+            <button class="action-btn" title="Compare">⇄</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">SaaS Templates</span>
+          <h3 class="product-title">SaaS Starter Kit Pro</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="review-count">(94)</span>
+          </div>
+          <div class="product-footer">
+            <span class="price">$79.99</span>
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-tags="new">
+        <div class="product-media">
+          <div class="product-thumb thumb-4"></div>
+          <div class="product-badges"><span class="badge badge-new">New</span></div>
+          <div class="product-actions">
+            <button class="action-btn" title="Wishlist">♡</button>
+            <button class="action-btn" title="Quick View" onclick="openModal('Python Web Scraper Suite', '$19.99', '⭐ 4.7 (203 reviews)', 'Advanced Playwright + BeautifulSoup scraper with proxy rotation, CAPTCHA bypass helpers, and built-in scheduler.')">👁</button>
+            <button class="action-btn" title="Compare">⇄</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Python Scripts</span>
+          <h3 class="product-title">Python Web Scraper Suite</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="review-count">(203)</span>
+          </div>
+          <div class="product-footer">
+            <span class="price">$19.99</span>
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-tags="free">
+        <div class="product-media">
+          <div class="product-thumb thumb-5"></div>
+          <div class="product-badges"><span class="badge badge-free">FREE</span></div>
+          <div class="product-actions">
+            <button class="action-btn" title="Wishlist">♡</button>
+            <button class="action-btn" title="Quick View" onclick="openModal('Node.js REST API Template', 'Free', '⭐ 4.6 (451 reviews)', 'Production-ready Express REST API with JWT auth, rate limiting, validation, logging, and Docker support.')">👁</button>
+            <button class="action-btn" title="Compare">⇄</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Node.js</span>
+          <h3 class="product-title">Node.js REST API Template</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span>
+            <span class="review-count">(451)</span>
+          </div>
+          <div class="product-footer">
+            <span class="price price-free">Free</span>
+            <button class="add-cart">Download</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-tags="bestseller sale">
+        <div class="product-media">
+          <div class="product-thumb thumb-6"></div>
+          <div class="product-badges">
+            <span class="badge badge-hot">🔥 Best Seller</span>
+            <span class="badge badge-sale">−25%</span>
+          </div>
+          <div class="product-actions">
+            <button class="action-btn" title="Wishlist">♡</button>
+            <button class="action-btn" title="Quick View" onclick="openModal('AI Chatbot Integration Kit', '$44.99', '⭐ 4.9 (128 reviews)', 'Plug-and-play GPT-4o chatbot widget with streaming, memory, tool use, and white-label customisation.')">👁</button>
+            <button class="action-btn" title="Compare">⇄</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">AI Tools</span>
+          <h3 class="product-title">AI Chatbot Integration Kit</h3>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span>
+            <span class="review-count">(128)</span>
+          </div>
+          <div class="product-footer">
+            <span class="price-old">$59.99</span>
+            <span class="price">$44.99</span>
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="load-more-wrap">
+      <a href="#" class="btn-outline">View All Products →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ SEARCH ══════════════════ -->
+<section class="section search-section">
+  <div class="container">
+    <div class="search-box">
+      <h2>Find Your Perfect Script</h2>
+      <div class="search-input-wrap">
+        <input type="text" id="searchInput" placeholder="Search scripts, bots, templates..." oninput="liveSearch(this.value)" />
+        <button class="search-btn">🔍 Search</button>
+      </div>
+      <div class="search-filters">
+        <select><option>All Categories</option><option>Discord Bots</option><option>FiveM Scripts</option><option>Python</option><option>SaaS</option></select>
+        <select><option>Any Price</option><option>Free</option><option>Under $20</option><option>$20–$50</option><option>$50+</option></select>
+        <select><option>Any Rating</option><option>5 Stars</option><option>4+ Stars</option><option>3+ Stars</option></select>
+        <select><option>Sort By</option><option>Newest</option><option>Best Selling</option><option>Price Low–High</option><option>Most Downloaded</option></select>
+      </div>
+      <div class="live-results" id="liveResults"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PRICING ══════════════════ -->
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Plans</div>
+      <h2 class="section-title">Simple Pricing</h2>
+      <p class="section-sub">Pick a plan that fits how you build.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="plan-name">Basic</div>
+        <div class="plan-price">$0 <span>/mo</span></div>
+        <ul class="plan-features">
+          <li>✓ Browse all free scripts</li>
+          <li>✓ Community access</li>
+          <li>✓ Basic documentation</li>
+          <li>✗ Premium downloads</li>
+          <li>✗ Priority support</li>
+          <li>✗ Commercial license</li>
+        </ul>
+        <a href="#" class="btn-outline plan-btn">Get Started</a>
+      </div>
+      <div class="price-card price-card-featured">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-name">Professional</div>
+        <div class="plan-price">$19 <span>/mo</span></div>
+        <ul class="plan-features">
+          <li>✓ All free scripts</li>
+          <li>✓ 10 premium downloads/mo</li>
+          <li>✓ Full documentation</li>
+          <li>✓ Priority support</li>
+          <li>✓ Personal license</li>
+          <li>✗ Commercial license</li>
+        </ul>
+        <a href="#" class="btn-primary plan-btn">Start Free Trial</a>
+      </div>
+      <div class="price-card">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price">$79 <span>/mo</span></div>
+        <ul class="plan-features">
+          <li>✓ Unlimited downloads</li>
+          <li>✓ Commercial license</li>
+          <li>✓ Team accounts (5 seats)</li>
+          <li>✓ Dedicated support</li>
+          <li>✓ Custom integrations</li>
+          <li>✓ API access</li>
+        </ul>
+        <a href="#" class="btn-outline plan-btn">Contact Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ HOW IT WORKS ══════════════════ -->
+<section class="section how-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Process</div>
+      <h2 class="section-title">How It Works</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3>Browse & Discover</h3>
+        <p>Search our marketplace of 12,000+ scripts, filter by category, price, and rating.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3>Purchase Securely</h3>
+        <p>Pay with Stripe, PayPal, crypto or card — all transactions are SSL encrypted.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3>Instant Download</h3>
+        <p>Get your license key and source code immediately after payment. No waiting.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <h3>Ship Your Project</h3>
+        <p>Follow our documentation, join our Discord for help, and launch with confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ TESTIMONIALS ══════════════════ -->
+<section class="section reviews-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Reviews</div>
+      <h2 class="section-title">What Developers Say</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"The FiveM HUD I purchased saved me weeks of work. Documentation is perfect and support replied in under an hour."</p>
+        <div class="reviewer">
+          <div class="avatar av1">KD</div>
+          <div><strong>Kyle D.</strong><br /><small>FiveM Server Owner</small></div>
+        </div>
+      </div>
+      <div class="review-card review-featured">
+        <div class="review-stars">★★★★★</div>
+        <p>"ScriptForge is my go-to for every project. The SaaS template alone saved my startup $15k in dev time. Absolute must-buy."</p>
+        <div class="reviewer">
+          <div class="avatar av2">SA</div>
+          <div><strong>Sofia A.</strong><br /><small>Startup Founder</small></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"100+ Discord bots sold using the modbot template. Best investment I've made as a developer. Highly recommend."</p>
+        <div class="reviewer">
+          <div class="avatar av3">MR</div>
+          <div><strong>Marcus R.</strong><br /><small>Bot Developer</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ SELLER CTA ══════════════════ -->
+<section class="section seller-section" id="seller">
+  <div class="container">
+    <div class="seller-cta">
+      <div class="seller-content">
+        <div class="section-tag">Earn Money</div>
+        <h2>Sell Your Scripts Here</h2>
+        <p>Join 320+ verified sellers and turn your code into a passive income stream. We handle payments, delivery, licensing, and support infrastructure — you just ship great code.</p>
+        <ul class="seller-perks">
+          <li>💰 Keep up to 85% of every sale</li>
+          <li>📊 Real-time analytics dashboard</li>
+          <li>🔐 Automated license key system</li>
+          <li>💬 Built-in customer messaging</li>
+          <li>🏷️ Set your own pricing & coupons</li>
+        </ul>
+        <div class="seller-btns">
+          <a href="#" class="btn-primary">Apply as Seller</a>
+          <a href="#" class="btn-ghost">Learn More →</a>
+        </div>
+      </div>
+      <div class="seller-visual">
+        <div class="dashboard-mockup">
+          <div class="dash-header">Seller Dashboard</div>
+          <div class="dash-stat"><span>Revenue this month</span><strong>$4,280</strong></div>
+          <div class="dash-stat"><span>Total sales</span><strong>214</strong></div>
+          <div class="dash-stat"><span>Active products</span><strong>12</strong></div>
+          <div class="dash-stat"><span>Avg. rating</span><strong>⭐ 4.9</strong></div>
+          <div class="dash-chart">
+            <div class="bar" style="height:40%"></div>
+            <div class="bar" style="height:60%"></div>
+            <div class="bar" style="height:75%"></div>
+            <div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:90%"></div>
+            <div class="bar active" style="height:100%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ BLOG ══════════════════ -->
+<section class="section blog-section" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Resources</div>
+      <h2 class="section-title">From the Blog</h2>
+      <p class="section-sub">Tutorials, guides, and industry insights.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card blog-featured">
+        <div class="blog-img bi1"></div>
+        <div class="blog-body">
+          <span class="blog-cat">Tutorial</span>
+          <h3>Building a Discord Bot from Scratch in 2025</h3>
+          <p>A comprehensive guide covering Discord.js v14, slash commands, and deployment on Railway.</p>
+          <div class="blog-meta"><span>Jun 3, 2025</span> · <span>8 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img bi2"></div>
+        <div class="blog-body">
+          <span class="blog-cat">AI</span>
+          <h3>How to Integrate GPT-4o Into Any Web App</h3>
+          <p>Step-by-step walkthrough of streaming, function calling and context management.</p>
+          <div class="blog-meta"><span>May 28, 2025</span> · <span>6 min read</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img bi3"></div>
+        <div class="blog-body">
+          <span class="blog-cat">Business</span>
+          <h3>How I Made $8k/Month Selling Scripts Online</h3>
+          <p>Real income breakdown, product strategy, and lessons from a ScriptForge top seller.</p>
+          <div class="blog-meta"><span>May 20, 2025</span> · <span>10 min read</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PAYMENT METHODS ══════════════════ -->
+<section class="section payments-section">
+  <div class="container">
+    <div class="payments-strip">
+      <span class="pay-label">Accepted Payments</span>
+      <div class="pay-logos">
+        <span class="pay-logo">💳 Stripe</span>
+        <span class="pay-logo">🅿️ PayPal</span>
+        <span class="pay-logo"> Apple Pay</span>
+        <span class="pay-logo">G Google Pay</span>
+        <span class="pay-logo">₿ Crypto</span>
+        <span class="pay-logo">🏦 Bank Transfer</span>
+      </div>
+      <div class="guarantee">
+        <strong>14-Day Money-Back Guarantee</strong> — No questions asked.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo logo-lg">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">Script<em>Forge</em></span>
+        </div>
+        <p>The premium marketplace for scripts, bots, and development resources. Built by devs, for devs.</p>
+        <div class="social-links">
+          <a href="#" title="Discord">💬</a>
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="Twitter/X">𝕏</a>
+          <a href="#" title="GitHub">⌥</a>
+          <a href="#" title="LinkedIn">in</a>
+        </div>
+        <div class="newsletter">
+          <input type="email" placeholder="Your email address" />
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Marketplace</h4>
+        <a href="#">Browse Scripts</a>
+        <a href="#">New Releases</a>
+        <a href="#">Best Sellers</a>
+        <a href="#">Free Scripts</a>
+        <a href="#">Become a Seller</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#">Documentation</a>
+        <a href="#">Tutorials</a>
+        <a href="#">API Reference</a>
+        <a href="#">Support Center</a>
+        <a href="#">Affiliate Program</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">License Agreement</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© 2025 ScriptForge. All rights reserved.</span>
+      <span>Made with ⚡ for developers worldwide</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════ QUICK VIEW MODAL ══════════════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-thumb"></div>
+    <div class="modal-body">
+      <h2 id="modalTitle"></h2>
+      <div id="modalRating" class="modal-rating"></div>
+      <p id="modalDesc"></p>
+      <div class="modal-options">
+        <label><input type="radio" name="license" checked /> Personal License</label>
+        <label><input type="radio" name="license" /> Commercial License (+$20)</label>
+        <label><input type="radio" name="license" /> Extended License (+$40)</label>
+      </div>
+      <div class="modal-footer">
+        <span id="modalPrice" class="modal-price"></span>
+        <button class="btn-primary">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ CART TOAST ══════════════════ -->
+<div class="cart-toast" id="cartToast">✓ Added to cart!</div>
+
+<!-- ══════════════════ BACK TO TOP ══════════════════ -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="main.js"></script>
+</body>
+</html>
